@@ -4,7 +4,7 @@
 
 вообще я не хотел писать именно публичный гайд для всех, но информации собралось уж слишком много, поэтому я сделал этот репозиторий публичным
 
-Речь про форк от Sergeydigl3 (https://github.com/Sergeydigl3/zapret-discord-youtube-linux) — он берёт за основу оригинальный zapret от bol-van и стратегии от Flowseal, и оборачивает это в более-менее удобный скрипт для Linux. YouTube, Discord, всякое остальное заблокированное
+Речь про форк от Sergeydigl3 (https://github.com/Sergeydigl3/zapret-discord-youtube-linux) — он берёт за основу оригинальный zapret от bol-van и стратегии от Flowseal, и оборачивает это в более-менее удобный скрипт для Linux. YouTube, Discord, всякое остальное такое "заблокированное" 
 
 Проверял на **Arch Linux** в 2025 году. На Ubuntu и Debian в целом то же самое, только пакеты ставятся через apt
 

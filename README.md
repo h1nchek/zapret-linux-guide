@@ -1,3 +1,9 @@
+> **Архив / Archived project:** Проект больше не сопровождается. Новых обновлений, исправлений и релизов не планируется. Репозиторий оставлен для истории и возможного форка.
+>
+> **Archived:** This project is no longer maintained. No further updates, fixes, or releases are planned. This repository is retained for reference and possible forks.
+
+---
+
 # Zapret на Linux — и его настройка
 
 Это не официальная документация и не копипаста с реддита. Просто записал для себя, пока не забыл, как вообще заставить всё это работать. Может кому пригодится
